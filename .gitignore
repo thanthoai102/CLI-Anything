@@ -345,7 +345,3 @@ assets/gen_typing_gif.py
 !/jumpserver/
 !/jumpserver/agent-harness/
 !/cli_anything/jumpserver/
-!/shopee/
-/shopee/*
-/shopee/.*
-!/shopee/agent-harness/
