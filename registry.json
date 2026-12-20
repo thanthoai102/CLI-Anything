@@ -1035,6 +1035,25 @@
       ]
     },
     {
+      "name": "shopee",
+      "display_name": "Shopee Affiliate",
+      "version": "1.0.0",
+      "description": "Shopee affiliate marketing: search commission-paying product offers, create tracked short links, sync products into your site's JSON catalog",
+      "requires": "Shopee Affiliate account; Open API AppID/secret for API commands (browser capture works without)",
+      "homepage": "https://affiliate.shopee.vn",
+      "source_url": null,
+      "install_cmd": "pip install git+https://github.com/thanthoai102/CLI-Anything.git#subdirectory=shopee/agent-harness",
+      "entry_point": "cli-anything-shopee",
+      "skill_md": "skills/cli-anything-shopee/SKILL.md",
+      "category": "web",
+      "contributors": [
+        {
+          "name": "thanthoai102",
+          "url": "https://github.com/thanthoai102"
+        }
+      ]
+    },
+    {
       "name": "godot",
       "display_name": "Godot Engine",
       "version": "1.0.0",
