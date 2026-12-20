@@ -1350,6 +1350,13 @@ Each application received complete, production-ready CLI interfaces — not demo
 <td align="center">✅ 40</td>
 </tr>
 <tr>
+<td align="center"><strong>🛒 <a href="shopee/agent-harness/">Shopee Affiliate</a></strong></td>
+<td>Affiliate Marketing</td>
+<td><code>cli-anything-shopee</code></td>
+<td>Shopee Affiliate Open API (GraphQL) + read-only browser capture</td>
+<td align="center">✅ 42</td>
+</tr>
+<tr>
 <td align="center"><strong>📈 <a href="unrealinsights/agent-harness/">Unreal Insights</a></strong></td>
 <td>Performance Profiling</td>
 <td><code>cli-anything-unrealinsights</code></td>
@@ -1541,6 +1548,7 @@ cli-anything/
 ├── 🎬 openscreen/agent-harness/         # Openscreen CLI — screen recording editor (101 tests)
 ├── ☁️ cloudcompare/agent-harness/       # CloudCompare CLI (88 tests)
 ├── 🔍 exa/agent-harness/               # Exa CLI (40 tests)
+├── 🛒 shopee/agent-harness/            # Shopee Affiliate CLI (42 tests)
 └── ⛅ cloudanalyzer/agent-harness/      # CloudAnalyzer CLI (14 tests)
 └── 🔩 3MF/agent-harness/               # 3MF Mesh Editor CLI (50+ tests)
 ```
